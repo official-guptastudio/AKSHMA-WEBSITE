@@ -1,4 +1,18 @@
+# AKSHMA — public search and AI crawler permissions
+
 User-agent: *
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
 Allow: /
 
 Sitemap: https://akshma-official.vercel.app/sitemap.xml
